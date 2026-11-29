@@ -11,7 +11,7 @@
 //         case age 
 //     }
 // }
-const checkAge = age => age >= 18 ? "true" : "false";
+const checkAge = age => age >= 18;
 
 console.log (checkAge(25));
 console.log (checkAge(15));

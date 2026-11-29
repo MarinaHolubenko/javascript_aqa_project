@@ -10,15 +10,13 @@
 
 
 function checkPlacingOrderPossibility (availableQuantity, orderedQuantity){
-    let orderPossibilityResponse;
     if (orderedQuantity===0){
-        orderPossibilityResponse = "Your order is empty";
+       return "Your order is empty";
     } else if (orderedQuantity > availableQuantity){
-        orderPossibilityResponse = "Your order is too large, we don’t have enough goods.";
+        return "Your order is too large, we don’t have enough goods.";
     } else if (orderedQuantity <= availableQuantity){
-        orderPossibilityResponse = "Your order is accepted";
+        return "Your order is accepted";
     }
-    return orderPossibilityResponse;
 }
 
 console.log (checkPlacingOrderPossibility(5,5));
