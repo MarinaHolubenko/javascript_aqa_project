@@ -8,23 +8,23 @@
 
 // Function Declaration
 
-function CalculateRectangularSquare (rectangularWidth, rectangularHeight){
+function сalculateRectangularSquare (rectangularWidth, rectangularHeight){
   return (rectangularWidth * rectangularHeight);
 }
 
-console.log (`Square of rectangular 1 is ${CalculateRectangularSquare(5, 10)}`);
+console.log (`Square of rectangular 1 is ${сalculateRectangularSquare(5, 10)}`);
 
 //Function Expression
-const CalculateRectangularSquareFunctionExpression = function (width, height){
+const сalculateRectangularSquareFunctionExpression = function (width, height){
   return (width * height);
 }
 
-console.log (`Square of rectangular 2 is ${CalculateRectangularSquareFunctionExpression(7,3)}`);
+console.log (`Square of rectangular 2 is ${сalculateRectangularSquareFunctionExpression(7,3)}`);
 
 
 //Arrow Function
-const CalculateRectangularSquareArrowFunction = (widthOfRectangular, heightOfRectangular) => {
+const сalculateRectangularSquareArrowFunction = (widthOfRectangular, heightOfRectangular) => {
   return widthOfRectangular * heightOfRectangular
 };
 
-console.log (`Square of rectangular 3 is ${CalculateRectangularSquareArrowFunction(5, 8)}`);
+console.log (`Square of rectangular 3 is ${сalculateRectangularSquareArrowFunction(5, 8)}`);
