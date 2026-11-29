@@ -12,10 +12,10 @@
   },
   "license": "ISC",
   "author": "Marina Holubenko",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "node nodebasics/index.mjs"
+    "test": "node nodebasics/index.js"
   },
   "dependencies": {
     "chalk": "6.0.1"
