@@ -4,5 +4,6 @@
 // Виведіть обидва масиви в консоль
 
 const numbersArray = [1,10,14,2,4,5,43,34];
-numbersArray.sort((a, b) => a-b);
-console.log (numbersArray);
+const copiedArray = [...numbersArray];
+copiedArray.sort((a, b) => a-b);
+console.log (copiedArray);
